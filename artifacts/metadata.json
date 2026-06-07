@@ -1,0 +1,44 @@
+{
+  "trade_classes": [
+    "carpenter",
+    "cleaner",
+    "driver",
+    "electrician",
+    "mason",
+    "painter",
+    "plumber",
+    "welder"
+  ],
+  "resume_classes": [
+    "ACCOUNTANT",
+    "ADVOCATE",
+    "AGRICULTURE",
+    "APPAREL",
+    "ARTS",
+    "AUTOMOBILE",
+    "AVIATION",
+    "BANKING",
+    "BPO",
+    "BUSINESS-DEVELOPMENT",
+    "CHEF",
+    "CONSTRUCTION",
+    "CONSULTANT",
+    "DESIGNER",
+    "DIGITAL-MEDIA",
+    "ENGINEERING",
+    "FINANCE",
+    "FITNESS",
+    "HEALTHCARE",
+    "HR",
+    "INFORMATION-TECHNOLOGY",
+    "PUBLIC-RELATIONS",
+    "SALES",
+    "TEACHER"
+  ],
+  "best_resume_model": "LinearSVC",
+  "resume_metrics": {
+    "accuracy": 0.7062374245472837,
+    "macro_f1": 0.6611972446093015
+  },
+  "vectorizer": "tfidf(1,2)"
+}

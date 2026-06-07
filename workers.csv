@@ -1,0 +1,41 @@
+name,phone,trade,skills,neighborhood,lat,lng,hourly_rate,experience_years,avg_rating,rating_count,jobs_completed,jobs_accepted,available_days
+Wanjiku (Plumber),+254713198246,plumber,"Plumbing, leak repair, drainage, water tanks, pipe fitting",Kahawa,-1.19233,36.9288,500,4,3.9,3,4,4,Mon|Tue|Wed|Thu|Fri|Sat|Sun
+Mutua (Plumber),+254729325772,plumber,"Plumbing, leak repair, drainage, water tanks, pipe fitting",Karen,-1.31756,36.71593,600,2,0.0,0,0,2,Mon|Tue|Wed|Thu|Sat|Sun
+Akinyi (Plumber),+254756705397,plumber,"Plumbing, leak repair, drainage, water tanks, pipe fitting",Lavington,-1.28996,36.76903,500,12,0.0,0,6,6,Mon|Tue|Wed|Thu|Sat|Sun
+Atieno (Plumber),+254795379946,plumber,"Plumbing, leak repair, drainage, water tanks, pipe fitting",Ngara,-1.28258,36.82467,350,10,4.7,40,40,42,Mon|Tue|Thu|Fri|Sat|Sun
+Wanjiku (Plumber),+254750520651,plumber,"Plumbing, leak repair, drainage, water tanks, pipe fitting",Kilimani,-1.29612,36.79351,550,2,4.3,40,45,45,Tue|Wed|Fri|Sat|Sun
+Maina (Electrician),+254764711878,electrician,"Electrical wiring, sockets, circuit breakers, solar, rewiring",Karen,-1.3222,36.71845,700,6,3.8,15,16,17,Mon|Tue|Wed|Thu|Fri|Sun
+Akinyi (Electrician),+254769654816,electrician,"Electrical wiring, sockets, circuit breakers, solar, rewiring",Ngara,-1.28237,36.83306,550,9,4.5,60,58,61,Mon|Tue|Wed|Thu|Fri|Sat|Sun
+Chebet (Electrician),+254791632323,electrician,"Electrical wiring, sockets, circuit breakers, solar, rewiring",Kibera,-1.31487,36.78809,500,3,4.7,40,43,44,Mon|Tue|Wed|Fri
+Kiprono (Electrician),+254782182582,electrician,"Electrical wiring, sockets, circuit breakers, solar, rewiring",Ruaka,-1.20922,36.76847,350,12,4.7,8,11,12,Mon|Tue|Thu|Fri
+Chebet (Electrician),+254761804314,electrician,"Electrical wiring, sockets, circuit breakers, solar, rewiring",Umoja,-1.27947,36.90242,600,8,3.9,3,8,9,Mon|Tue|Thu|Fri|Sun
+Kiprono (Mason),+254718132938,mason,"Masonry, bricklaying, plastering, foundations, concrete",Roysambu,-1.22059,36.88542,600,2,4.4,3,3,3,Tue|Wed|Thu|Fri
+Atieno (Mason),+254722201639,mason,"Masonry, bricklaying, plastering, foundations, concrete",Embakasi,-1.31576,36.90536,700,6,4.3,22,22,25,Mon|Tue|Wed|Thu|Fri|Sat|Sun
+Cherono (Mason),+254767246991,mason,"Masonry, bricklaying, plastering, foundations, concrete",Kilimani,-1.28512,36.79051,700,3,0.0,0,2,3,Mon|Tue|Wed|Thu|Fri
+Kiprono (Mason),+254731526156,mason,"Masonry, bricklaying, plastering, foundations, concrete",Lavington,-1.27033,36.77121,800,8,0.0,0,8,8,Mon|Tue|Thu|Sun
+Mwangi (Mason),+254734411120,mason,"Masonry, bricklaying, plastering, foundations, concrete",Kilimani,-1.30255,36.78067,500,1,4.6,60,61,64,Mon|Tue|Wed|Thu|Fri|Sat|Sun
+Kamau (Painter),+254786171262,painter,"Painting, wall finishing, waterproofing, decoration",Kasarani,-1.21758,36.89667,500,7,4.3,60,60,60,Mon|Tue|Wed|Fri|Sun
+Kiprono (Painter),+254743515011,painter,"Painting, wall finishing, waterproofing, decoration",Roysambu,-1.21864,36.88531,400,11,4.0,22,25,26,Mon|Wed|Thu|Fri|Sat|Sun
+Mwangi (Painter),+254754172132,painter,"Painting, wall finishing, waterproofing, decoration",Karen,-1.31679,36.71001,500,6,0.0,0,0,1,Mon|Tue|Wed|Thu|Fri|Sun
+Achieng (Painter),+254780262998,painter,"Painting, wall finishing, waterproofing, decoration",Kahawa,-1.17539,36.91819,550,5,3.7,40,40,42,Tue|Wed|Fri|Sat
+Mutua (Painter),+254715103717,painter,"Painting, wall finishing, waterproofing, decoration",Kahawa,-1.17978,36.91734,600,13,3.9,15,15,15,Mon|Tue|Wed|Thu|Fri|Sat|Sun
+Maina (Welder),+254780255287,welder,"Welding, metal gates, grills, steel fabrication",Donholm,-1.30377,36.87681,700,3,4.8,40,48,48,Mon|Tue|Wed|Thu|Sat|Sun
+Njoroge (Welder),+254732532322,welder,"Welding, metal gates, grills, steel fabrication",Kahawa,-1.18901,36.91347,300,3,4.3,60,65,66,Tue|Wed|Thu|Fri|Sat
+Kilonzo (Welder),+254754420015,welder,"Welding, metal gates, grills, steel fabrication",Umoja,-1.2764,36.88229,500,4,3.7,60,66,67,Mon|Tue|Thu|Fri|Sat
+Otieno (Welder),+254724373903,welder,"Welding, metal gates, grills, steel fabrication",Kibera,-1.30456,36.80041,400,10,4.1,8,13,16,Mon|Tue|Wed|Thu|Sat|Sun
+Barasa (Welder),+254710645175,welder,"Welding, metal gates, grills, steel fabrication",Kilimani,-1.28805,36.78357,900,11,4.8,15,16,18,Tue|Wed|Sat|Sun
+Barasa (Carpenter),+254751521947,carpenter,"Carpentry, furniture, cabinets, doors, wood finishing",Kilimani,-1.30092,36.78724,550,9,4.4,8,7,9,Mon|Tue|Wed|Thu|Fri|Sun
+Maina (Carpenter),+254787786508,carpenter,"Carpentry, furniture, cabinets, doors, wood finishing",Ruaka,-1.20334,36.77775,600,8,3.6,60,63,64,Mon|Tue|Wed|Thu|Fri|Sat|Sun
+Atieno (Carpenter),+254728125611,carpenter,"Carpentry, furniture, cabinets, doors, wood finishing",Kibera,-1.31293,36.79239,300,4,3.7,8,9,11,Mon|Tue|Thu|Fri|Sun
+Otieno (Carpenter),+254723916232,carpenter,"Carpentry, furniture, cabinets, doors, wood finishing",CBD,-1.28329,36.80987,700,4,4.1,40,45,46,Mon|Tue|Thu|Fri|Sat
+Akinyi (Carpenter),+254774547470,carpenter,"Carpentry, furniture, cabinets, doors, wood finishing",Donholm,-1.29802,36.89536,900,8,3.8,15,20,22,Mon|Tue|Wed|Thu|Fri|Sat|Sun
+Mutua (Cleaner),+254752435239,cleaner,"House cleaning, deep cleaning, laundry, fumigation",Lavington,-1.27234,36.76963,900,2,4.0,3,2,4,Tue|Wed|Thu|Sat|Sun
+Atieno (Cleaner),+254763508396,cleaner,"House cleaning, deep cleaning, laundry, fumigation",Umoja,-1.27835,36.88124,300,14,4.0,15,19,22,Thu|Fri|Sat|Sun
+Kiprono (Cleaner),+254744557007,cleaner,"House cleaning, deep cleaning, laundry, fumigation",Kasarani,-1.20897,36.89177,800,1,4.7,15,20,21,Mon|Tue|Wed|Thu|Fri|Sat|Sun
+Kilonzo (Cleaner),+254733152727,cleaner,"House cleaning, deep cleaning, laundry, fumigation",CBD,-1.28894,36.81875,550,7,0.0,0,0,1,Tue|Wed|Thu|Sat|Sun
+Cherono (Cleaner),+254716466960,cleaner,"House cleaning, deep cleaning, laundry, fumigation",Lavington,-1.26989,36.76468,500,11,4.1,60,58,61,Mon|Fri|Sat|Sun
+Kilonzo (Driver),+254799368690,driver,"Driving, delivery, logistics, airport transfers",Embakasi,-1.32392,36.88849,600,3,3.9,3,10,10,Mon|Tue|Thu|Fri|Sun
+Kamau (Driver),+254785824161,driver,"Driving, delivery, logistics, airport transfers",Roysambu,-1.21481,36.89359,500,2,4.5,22,25,28,Mon|Wed|Fri|Sat|Sun
+Barasa (Driver),+254772210665,driver,"Driving, delivery, logistics, airport transfers",Lavington,-1.29001,36.77079,700,6,4.1,40,46,48,Tue|Thu|Sat|Sun
+Barasa (Driver),+254785381433,driver,"Driving, delivery, logistics, airport transfers",Umoja,-1.27769,36.90287,600,14,4.4,8,13,16,Mon|Tue|Wed|Thu|Fri|Sat|Sun
+Mutua (Driver),+254786835244,driver,"Driving, delivery, logistics, airport transfers",Westlands,-1.27621,36.81342,550,9,4.2,3,6,8,Mon|Tue|Thu|Fri|Sat|Sun
